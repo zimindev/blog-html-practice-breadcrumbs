@@ -1,0 +1,20 @@
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pages :is(a, span) {
+  display: grid;
+  place-items: center;
+  min-width: 44px; /* easy to hit with a finger */
+  height: 44px;
+  border-radius: 10px;
+}
+
+.pages a { color: #fff; text-decoration: none; background: #21262d; }
+.pages a:hover { background: #30363d; }
+.pages [aria-current] { background: #bc4c00; }

@@ -1,0 +1,17 @@
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.crumbs li + li::before {
+  content: "/";
+  content: "/" / "";
+  margin-right: 10px;
+  opacity: 0.5;
+}
+
+.crumbs [aria-current] { font-weight: 700; }
